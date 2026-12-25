@@ -1,0 +1,5 @@
+name: teardown_re
+title: Reverse-engineer teardown
+description: Take apart a product feature, content format or funnel from public or paying-customer view only, with sourced SEEN/INFERRED/UNKNOWN findings, a clean-room spec in our own words, and what we would build differently.
+category: Work and knowledge
+include_in_prompt: false
