@@ -1,0 +1,2 @@
+# Spec in our words
+A paid data layer sits between market venues and the user's AI. It records liquidation estimates, confirmed prints, order books, flow, funding, positions and history at fine grain, exposes them as many small named tools, and lets the AI interrogate: decompose flow, compare cluster vs cover, check base rates with counts, stress-test a position against what stands in its path, rewind moments. Every answer timestamps its data read and separates seen fact from estimate. It refuses prediction/advice framing.
